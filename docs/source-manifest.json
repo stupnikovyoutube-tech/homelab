@@ -1,0 +1,390 @@
+{
+  "audit_date": "2026-11-28",
+  "scope": "Selected local source, documentation and structured evidence; no raw logs, screenshots, secrets or game data. Paths relative to projects/. Source files are not copied into this repository.",
+  "upstream": {
+    "repository": "https://github.com/VirtualDrivers/Linux-Virtual-Display-Driver",
+    "commit": "110cb0c9445f1df033f9b7ddff291440e3a30c66"
+  },
+  "files": [
+    {
+      "path": "bazzit/CATALOG-FIXES.md",
+      "bytes": 3110,
+      "sha256": "0847fb63f3ebee7ee0379813afeb9dddfc4e63b2f9f9abbc178711e2194853a4"
+    },
+    {
+      "path": "bazzit/CONTROLLER-CHECK.md",
+      "bytes": 3563,
+      "sha256": "e93225c3cb24035e7c319092ee3988c488dddf2cb5986f145566d3943758d163"
+    },
+    {
+      "path": "bazzit/GAME-CATALOGS.md",
+      "bytes": 4466,
+      "sha256": "35c13ee3c99f705cc8ab756e9ce55c7295a2180756b25f83e8b89b75e11a34f6"
+    },
+    {
+      "path": "bazzit/README.md",
+      "bytes": 6729,
+      "sha256": "cb4d1c1e72055c854213eaee0eb27076198caee2cb3cacd923f731e8db32d848"
+    },
+    {
+      "path": "bazzit/STATUS.md",
+      "bytes": 8978,
+      "sha256": "1fe1d96e67b97b5679bb0019b513b395dd7d1fc6635e2ce0c2e467423e9aaf1c"
+    },
+    {
+      "path": "bazzit/add-public-indexer.py",
+      "bytes": 927,
+      "sha256": "a3147d0b335ca850a23c4f46c84c81a9a478bef324afce5b507c5d12129afe58"
+    },
+    {
+      "path": "bazzit/add-to-steam.sh",
+      "bytes": 369,
+      "sha256": "e42a76e1d7be52440d3d3ef07e3146a5c4a8e19c65d66147a695276e15aa29ad"
+    },
+    {
+      "path": "bazzit/audit-controllers.py",
+      "bytes": 1678,
+      "sha256": "a15399ac775c3b435d105530fb43968110f6c0d9df0e1c0be5220a764a921fb7"
+    },
+    {
+      "path": "bazzit/audit-game-catalog.py",
+      "bytes": 2298,
+      "sha256": "deaf99bd714aca68b7b9ee06741fa9366e21cac5fa0a3c60c59379a61887eeff"
+    },
+    {
+      "path": "bazzit/bazzit-dualsense.service",
+      "bytes": 242,
+      "sha256": "539322d59bb972c623032a11d4643062dc1af946139af76fa18e4fdb1909d281"
+    },
+    {
+      "path": "bazzit/bazzit-voice.service",
+      "bytes": 305,
+      "sha256": "2ae06b2b2eb92430e07bf519ca24500bf112e925cfe82a6509599ffd353c5110"
+    },
+    {
+      "path": "bazzit/bazzit_waydroid_binder.te",
+      "bytes": 456,
+      "sha256": "7a82772567429b716e9ca0bec6fe55348d144da41256bc269b24005933905312"
+    },
+    {
+      "path": "bazzit/bluetooth-wakeup.py",
+      "bytes": 2226,
+      "sha256": "42d9c56fd24ca2e9f47947b0f367728322d1b179574221427c6b41f3bcf14581"
+    },
+    {
+      "path": "bazzit/configure-download-services.py",
+      "bytes": 4775,
+      "sha256": "08e2f75b4fed173796e00a5f934d6d492a5625f8aff5303f343455e0155bedc9"
+    },
+    {
+      "path": "bazzit/configure-emulators.py",
+      "bytes": 7415,
+      "sha256": "d933da2d526edd24e721f393124f7310a5020493c837be6df08815a0fd8a7641"
+    },
+    {
+      "path": "bazzit/configure-game-sources.py",
+      "bytes": 3055,
+      "sha256": "912f57562be9bc9bfb576b389e2c67f2f29dd42cb330d034e74c8ae9beeae670"
+    },
+    {
+      "path": "bazzit/configure-media.py",
+      "bytes": 4979,
+      "sha256": "27d4e8417ec2c0eb38482fb99116561e37fdb497740361e9d1c386967ecce1fb"
+    },
+    {
+      "path": "bazzit/configure-retro.py",
+      "bytes": 5016,
+      "sha256": "97ecdff812cd9c1e0f483d390cfacbe359c3b146bfaf42c473707a5d451d52dd"
+    },
+    {
+      "path": "bazzit/diagnose-android-tv.py",
+      "bytes": 829,
+      "sha256": "817a70ee913ab2d51934dfa2db49e5fdfa5f719f7375ffea7f93edea28c26c32"
+    },
+    {
+      "path": "bazzit/diagnose-atv-controller.sh",
+      "bytes": 776,
+      "sha256": "778224d3642994770a1eebeb9c73f0e0916ccde7941f0c0356fdbeb9a9ddf039"
+    },
+    {
+      "path": "bazzit/diagnose-atv-screen.sh",
+      "bytes": 680,
+      "sha256": "6700acae4ad59f9ce01b7d036a8b3405c43420a97a551b831934e8f4feddbe3f"
+    },
+    {
+      "path": "bazzit/diagnostics/bluetooth-wake-2026-11-08/README.md",
+      "bytes": 2535,
+      "sha256": "98e3c05dd6a579928e27e7a3a48d99f377a8774ba895314f589dbe7b6fc65bdb"
+    },
+    {
+      "path": "bazzit/diagnostics/gpu-2026-11-01/README.md",
+      "bytes": 1466,
+      "sha256": "a28d34fa0724b10854b6a0b30585ad60574e61e0f86ed67bd98ade8f726f04ce"
+    },
+    {
+      "path": "bazzit/finalize-android-tv.py",
+      "bytes": 1212,
+      "sha256": "ee5f0a22aefea52a74c45ec7562da69bbcca5018f3e93a83ecd2a40b12d1b182"
+    },
+    {
+      "path": "bazzit/fix-atv-back.py",
+      "bytes": 3698,
+      "sha256": "38f1a9ef95aeb3077574e8b31154757ddbdfca952a7f492b16de01557e78da14"
+    },
+    {
+      "path": "bazzit/fix-atv-video-addons.py",
+      "bytes": 8858,
+      "sha256": "84ddfc070480093237264124e5fdaa1603b89e712133beabf1bcccdbcc443284"
+    },
+    {
+      "path": "bazzit/fix-gta-controller.py",
+      "bytes": 2079,
+      "sha256": "75fc5e65c0160cd7cc1ff6a330599b237179c94c6d0c9bb32e5449d912a7fb78"
+    },
+    {
+      "path": "bazzit/fix-gta-intro.py",
+      "bytes": 2775,
+      "sha256": "e5c1d90ee6b653daadd94b0d864a8827abed51ee07e22a5d7771cb48b3dd7723"
+    },
+    {
+      "path": "bazzit/fix-gta-runtime.py",
+      "bytes": 2136,
+      "sha256": "ea8bea28d4308a6d2e890849c1257a5b6befe9485a4cc0d5a51a2dfbcc9e3f64"
+    },
+    {
+      "path": "bazzit/gui-exec.py",
+      "bytes": 475,
+      "sha256": "88948328517e7d861d179ed82a666aeedc0cc6f4da6eda7a11273342c8d694b6"
+    },
+    {
+      "path": "bazzit/import-zelda-saves.py",
+      "bytes": 2580,
+      "sha256": "1f715981ca644b7d8b8048f73a711663598cc3a3847ed1e691c6a6b6d354f6cc"
+    },
+    {
+      "path": "bazzit/improve-torrent-trackers.py",
+      "bytes": 1303,
+      "sha256": "9da2378b64e16b5353b7b9ae223f26fe66a14ed04b8cf0683c7377c3c4a742b8"
+    },
+    {
+      "path": "bazzit/install-emudeck.sh",
+      "bytes": 386,
+      "sha256": "d2a0285ff174f1049af423844a848a9b2e450d0ca467f4558533ee268b7fae15"
+    },
+    {
+      "path": "bazzit/install-gta-san-andreas.py",
+      "bytes": 7999,
+      "sha256": "665e12f318949614e5877bb758ec702621094d0a384ba32f3a3ebe517ef7b9c8"
+    },
+    {
+      "path": "bazzit/install-gta-silentpatch.py",
+      "bytes": 4422,
+      "sha256": "b26b00602500afd5c2960cbd53d89341a2464035b60c7cdade619e5b9868df6b"
+    },
+    {
+      "path": "bazzit/install-zelda.py",
+      "bytes": 2600,
+      "sha256": "a2939c017f9d328560fcb050fb6afd257877b195a2ee3bceea76d58a36364fbd"
+    },
+    {
+      "path": "bazzit/integrate-steam.py",
+      "bytes": 5597,
+      "sha256": "64fec6852b5fd9cf2fb74b3e0ffd4950289ecbb8604d3f5eaf72268e11f76c81"
+    },
+    {
+      "path": "bazzit/kodi-addon/service.py",
+      "bytes": 2841,
+      "sha256": "2173002b6e8f540adb109c4da4c34caa552a80ac786b319c2233b1cbed288adf"
+    },
+    {
+      "path": "bazzit/launch-kodi.py",
+      "bytes": 714,
+      "sha256": "e298acecba91a5f13c32b0f4cd4bc5e5fcacc8ebcf4a37f69c80bba9536ff78c"
+    },
+    {
+      "path": "bazzit/mic-supervisor.py",
+      "bytes": 1271,
+      "sha256": "8bf44473caba48825425f37f6b4f206782fec33b0dd5ceb03bed51f6ceb8cae0"
+    },
+    {
+      "path": "bazzit/polish-catalog.py",
+      "bytes": 2605,
+      "sha256": "fdcb021976536c1bbdb377eeba45ebcc62cfc606ea5eadf2bff69956b778c0de"
+    },
+    {
+      "path": "bazzit/setup-android-tv-root.sh",
+      "bytes": 841,
+      "sha256": "04ed43d3aafe07210f0d5af04ecf05f605914d854c6b01468516d343c00ae6e6"
+    },
+    {
+      "path": "bazzit/setup-databases.py",
+      "bytes": 1737,
+      "sha256": "070597a8a626752dca16083d30788e19b3e28ebd17e75970ebd86b70326bf6ad"
+    },
+    {
+      "path": "bazzit/setup-download-services.py",
+      "bytes": 2886,
+      "sha256": "8aef689b6ad902b61e6c3dd330f0401e1f61df8b5bfa6eee2513d5dce2964203"
+    },
+    {
+      "path": "bazzit/setup-qbittorrent-web.py",
+      "bytes": 4499,
+      "sha256": "d91b23a7ed5e2f35ad58cd4efca5ecb9c4f78a9ea3f1883a1cb4903a59215eb1"
+    },
+    {
+      "path": "bazzit/setup-voice.sh",
+      "bytes": 1507,
+      "sha256": "418b7209f635dfcffcb4693ce9d8dded2c4910df74468ba0c30f86334bb87430"
+    },
+    {
+      "path": "bazzit/setup.sh",
+      "bytes": 2905,
+      "sha256": "2224ed6d305c17d709c0f2e04a8634ea4add8aebabf9ee3e619f743993e24768"
+    },
+    {
+      "path": "bazzit/smoke-emulators.py",
+      "bytes": 2157,
+      "sha256": "2bc3202f569ce03e1d43b9f7db62815b217d6d037ad3e3e6640dbe64415665c5"
+    },
+    {
+      "path": "bazzit/status.sh",
+      "bytes": 565,
+      "sha256": "602e031e7de3408c1cc55d93f9e1afdb4ac002f180dd7bea78ddf94861ff02d9"
+    },
+    {
+      "path": "bazzit/steam-artwork.py",
+      "bytes": 7808,
+      "sha256": "57698ade10813dd19b4fac0a72cb42f44ed675d62907c2c18864179cb795da60"
+    },
+    {
+      "path": "bazzit/test-catalog-download.py",
+      "bytes": 836,
+      "sha256": "33fa0923df3c818db125586839e6c718d5498db96cfefd1247de07a677132985"
+    },
+    {
+      "path": "bazzit/test-torrent-transfer.py",
+      "bytes": 1394,
+      "sha256": "efabd2e830b2486f90029e61bca137f8de9ade8ffe9192ceca50532ea39e70a5"
+    },
+    {
+      "path": "bazzit/test_voice.py",
+      "bytes": 3693,
+      "sha256": "ce0c685623ac14d880aa536c912b60d49b4d8b14489fa7196a64b6ab03aa0e09"
+    },
+    {
+      "path": "bazzit/undo-gta-silentpatch.py",
+      "bytes": 2459,
+      "sha256": "7e6b709ac96b1fd65293e24d206ada40ac17ae3217c263510a1bcf329e7daacc"
+    },
+    {
+      "path": "bazzit/voice.example.json",
+      "bytes": 470,
+      "sha256": "2a2ba3ddb9533880c836f1b1afe72abae98cd7b444b160b6185243f3b13a1c04"
+    },
+    {
+      "path": "bazzit/voice.py",
+      "bytes": 12272,
+      "sha256": "c05e7ec4ff4d36a40d6299ea00816a07a765b0d0d6a0948a0c3b17ec53571555"
+    },
+    {
+      "path": "remote/README.md",
+      "bytes": 1170,
+      "sha256": "cf0d17f2bb488cb97063eb04e0e74d4bdc7445dd6ae7e95004506eba0e5efda8"
+    },
+    {
+      "path": "remote/diagnostics-20261127/AndroidTV-before-flicker.sh",
+      "bytes": 140,
+      "sha256": "250db1c30a50880f1413d55c41aa70b6f421ce4f582f820c030b784a2314f746"
+    },
+    {
+      "path": "remote/diagnostics-20261127/flicker-measurements.json",
+      "bytes": 511,
+      "sha256": "761320ed921bf54e94fbc494e2b5b5762e21ead4163570f9f46317f4977f2881"
+    },
+    {
+      "path": "remote/diagnostics-20261127/remote-bindings/final-player-checks.json",
+      "bytes": 240,
+      "sha256": "d145bda01f6995d2835f1078ac48e864031014551ca55547d7472641ec5e39c2"
+    },
+    {
+      "path": "remote/diagnostics-20261127/remote-bindings/live-tests.json",
+      "bytes": 582,
+      "sha256": "97a01282911a0ff4751190aed2250045c51d10472bd7efb10f3717a85c7f53c4"
+    },
+    {
+      "path": "remote/diagnostics-20261127/remote-bindings/summary.txt",
+      "bytes": 2465,
+      "sha256": "8664706b84427c063d3b95600ff2d5edb39775ec562d15a4ae6dd2cc524a4ba8"
+    },
+    {
+      "path": "remote/diagnostics-20261127/repairs.txt",
+      "bytes": 2846,
+      "sha256": "8060975d0b9f888470f34a9de27252134c122990b1f8b81ed42dccd890163b14"
+    },
+    {
+      "path": "remote/fix-remote-autoload.sh",
+      "bytes": 2005,
+      "sha256": "d76af4fee11923d6348d8c6bedfffa05745c144b5c0ddda2168491daea27d1b0"
+    },
+    {
+      "path": "remote/fix-waydroid-keyboard.py",
+      "bytes": 3469,
+      "sha256": "27f47c5b7eae33fd332ece5b0532557f1a42240492f67a8eebea07c18e46fc0e"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/LICENSE",
+      "bytes": 2639,
+      "sha256": "de019adc5309d5611466373c06acffe50ae4bfb3987b1e24f6163924ff5c46a8"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/README.md",
+      "bytes": 5191,
+      "sha256": "143aa70370fa3ba719b25ef7f2a4f276c7f6cb8e68699a3beb0c5009d5323f51"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/install.sh",
+      "bytes": 3084,
+      "sha256": "55e3fbe50d08016d6aca668ab7d8c2bd5558b518d6f3c5b3a365b662571d2afa"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/linux_vdd/__init__.py",
+      "bytes": 189,
+      "sha256": "e72878e06fc30881098d2421ee81eba32e282d800c327ffdb737f6e72aaef426"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/linux_vdd/app.py",
+      "bytes": 24631,
+      "sha256": "1346a53a103e0e9119698f03f7510b3a1f5bb7d26def0dc546c169c828d20073"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/linux_vdd/dialogs.py",
+      "bytes": 21120,
+      "sha256": "cc84a162224ae76ec7d696fb31e745409079567be1e35ae023592888553ccea3"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/linux_vdd/display_manager.py",
+      "bytes": 44804,
+      "sha256": "d7c45117a2b3d04a6bc99f33e15fbc183f3684e8dfb1579c6330417c73902d6b"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/linux_vdd/modeline.py",
+      "bytes": 6489,
+      "sha256": "db113b8d6266c61bbf0602293229223d856f46e0de92768a4c21226d574b0fb2"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/uninstall.sh",
+      "bytes": 575,
+      "sha256": "a2f9684e9676d857c321ddbab4c4be85a2e9375e0d6a41159a4b64b454985b81"
+    },
+    {
+      "path": "vdd/Linux-Virtual-Display-Driver/vdd.py",
+      "bytes": 162,
+      "sha256": "2db0171f9f49ff3c8c54188d2ce39369e08c1e5f89bd077c16371271b4c6fd85"
+    },
+    {
+      "path": "vdd/README.md",
+      "bytes": 589,
+      "sha256": "6963a2c54965175a6a20e1e6d61b6c2830320f0a371523344856694907c752a6"
+    }
+  ]
+}
